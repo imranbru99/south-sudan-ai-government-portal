@@ -1,0 +1,575 @@
+{
+  "name": "South Sudan",
+  "slug": "south-sudan",
+  "iso2": "SS",
+  "accent": "#078930",
+  "capital": "Juba",
+  "officialName": "Republic of South Sudan",
+  "tagline": "Juba ministries and the states of the transitional government",
+  "population": "≈12.6 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Follows the Juba cabinet under President Salva Kiir",
+    "Uses states, counties and payams",
+    "Separates petroleum, humanitarian affairs and general education"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "foreign",
+    "interior",
+    "justice"
+  ],
+  "nationalFocus": "Juba health referrals, the certificate examinations, and humanitarian registration alongside petroleum revenue questions.",
+  "geo": {
+    "levels": [
+      "State",
+      "County",
+      "Payam"
+    ],
+    "regions": [
+      {
+        "name": "Central Equatoria",
+        "districts": [
+          {
+            "name": "Juba",
+            "areas": [
+              "Juba",
+              "Kator",
+              "Munuki"
+            ]
+          },
+          {
+            "name": "Yei",
+            "areas": [
+              "Yei"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eastern Equatoria",
+        "districts": [
+          {
+            "name": "Torit",
+            "areas": [
+              "Torit"
+            ]
+          },
+          {
+            "name": "Kapoeta",
+            "areas": [
+              "Kapoeta"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Western Equatoria",
+        "districts": [
+          {
+            "name": "Yambio",
+            "areas": [
+              "Yambio"
+            ]
+          },
+          {
+            "name": "Maridi",
+            "areas": [
+              "Maridi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jonglei",
+        "districts": [
+          {
+            "name": "Bor",
+            "areas": [
+              "Bor"
+            ]
+          },
+          {
+            "name": "Akobo",
+            "areas": [
+              "Akobo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lakes",
+        "districts": [
+          {
+            "name": "Rumbek",
+            "areas": [
+              "Rumbek"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Warrap",
+        "districts": [
+          {
+            "name": "Kuajok",
+            "areas": [
+              "Kuajok"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Unity",
+        "districts": [
+          {
+            "name": "Bentiu",
+            "areas": [
+              "Bentiu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Upper Nile",
+        "districts": [
+          {
+            "name": "Malakal",
+            "areas": [
+              "Malakal"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northern Bahr el Ghazal",
+        "districts": [
+          {
+            "name": "Aweil",
+            "areas": [
+              "Aweil"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Western Bahr el Ghazal",
+        "districts": [
+          {
+            "name": "Wau",
+            "areas": [
+              "Wau"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Transitional presidential republic. The president is head of state and government under the revitalised peace framework, with a transitional legislature in Juba.",
+  "executive": "Checked 2 December 2026: Salva Kiir Mayardit is president of South Sudan and head of government. The presidency is at State House J1 in Juba.",
+  "repoDescription": "Citizen desk for South Sudan following the Juba cabinet under President Salva Kiir Mayardit, including health, general education and humanitarian affairs. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.goss.gov.ss/",
+    "https://mofep.gov.ss/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry in Juba sets policy for teaching hospitals and works with state health departments on outbreaks and essential medicines.",
+      "services": [
+        {
+          "name": "Juba Teaching Hospital referral",
+          "description": "Juba Teaching Hospital referral is handled by Ministry of Health for a resident of South Sudan."
+        },
+        {
+          "name": "Essential medicines list",
+          "description": "Essential medicines list is handled by Ministry of Health for a resident of South Sudan."
+        },
+        {
+          "name": "Outbreak notice",
+          "description": "Outbreak notice is handled by Ministry of Health for a resident of South Sudan."
+        }
+      ],
+      "commonIssues": [
+        "Juba Teaching Hospital referral does not show the applicant in South Sudan",
+        "Essential medicines list was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start Juba Teaching Hospital referral only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for Essential medicines list; local counters in South Sudan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Juba Teaching Hospital referral",
+          "steps": [
+            {
+              "title": "Confirm Juba Teaching Hospital referral",
+              "body": "Check that Ministry of Health is the body that accepts Juba Teaching Hospital referral for a resident of South Sudan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Juba Teaching Hospital referral. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Juba Teaching Hospital referral and save the reference number. Use it if you later ask about Outbreak notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of General Education and Instruction",
+      "icon": "GraduationCap",
+      "description": "General education runs the certificate examinations and school policy. Higher education is a separate ministry and is not marked as the education desk.",
+      "services": [
+        {
+          "name": "Certificate examination",
+          "description": "Certificate examination is handled by Ministry of General Education and Instruction for a resident of South Sudan."
+        },
+        {
+          "name": "School registration number",
+          "description": "School registration number is handled by Ministry of General Education and Instruction for a resident of South Sudan."
+        },
+        {
+          "name": "Teacher payroll query",
+          "description": "Teacher payroll query is handled by Ministry of General Education and Instruction for a resident of South Sudan."
+        }
+      ],
+      "commonIssues": [
+        "Certificate examination does not show the applicant in South Sudan",
+        "School registration number was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of General Education and Instruction record"
+      ],
+      "documentTips": [
+        "Start Certificate examination only after the identity document matches the spelling held by Ministry of General Education and Instruction.",
+        "Keep the receipt for School registration number; local counters in South Sudan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificate examination",
+          "steps": [
+            {
+              "title": "Confirm Certificate examination",
+              "body": "Check that Ministry of General Education and Instruction is the body that accepts Certificate examination for a resident of South Sudan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Certificate examination. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Certificate examination and save the reference number. Use it if you later ask about Teacher payroll query."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance and Planning",
+      "icon": "Banknote",
+      "description": "Finance and planning cover the budget, customs and non-oil revenue of the transitional government.",
+      "services": [
+        {
+          "name": "Tax registration",
+          "description": "Tax registration is handled by Ministry of Finance and Planning for a resident of South Sudan."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance and Planning for a resident of South Sudan."
+        },
+        {
+          "name": "Budget release query",
+          "description": "Budget release query is handled by Ministry of Finance and Planning for a resident of South Sudan."
+        }
+      ],
+      "commonIssues": [
+        "Tax registration does not show the applicant in South Sudan",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance and Planning record"
+      ],
+      "documentTips": [
+        "Start Tax registration only after the identity document matches the spelling held by Ministry of Finance and Planning.",
+        "Keep the receipt for Customs declaration; local counters in South Sudan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax registration",
+          "steps": [
+            {
+              "title": "Confirm Tax registration",
+              "body": "Check that Ministry of Finance and Planning is the body that accepts Tax registration for a resident of South Sudan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Tax registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Tax registration and save the reference number. Use it if you later ask about Budget release query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs and International Cooperation",
+      "icon": "Globe",
+      "description": "Foreign affairs runs South Sudanese missions and consular help. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs and International Cooperation for a resident of South Sudan."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Affairs and International Cooperation for a resident of South Sudan."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Foreign Affairs and International Cooperation for a resident of South Sudan."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in South Sudan",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs and International Cooperation record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs and International Cooperation.",
+        "Keep the receipt for Document legalisation; local counters in South Sudan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs and International Cooperation is the body that accepts Consular assistance for a resident of South Sudan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The interior ministry covers the police, civil registration and internal security administration.",
+      "services": [
+        {
+          "name": "Nationality certificate",
+          "description": "Nationality certificate is handled by Ministry of Interior for a resident of South Sudan."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of Interior for a resident of South Sudan."
+        },
+        {
+          "name": "Civil registration extract",
+          "description": "Civil registration extract is handled by Ministry of Interior for a resident of South Sudan."
+        }
+      ],
+      "commonIssues": [
+        "Nationality certificate does not show the applicant in South Sudan",
+        "Police report was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Interior record"
+      ],
+      "documentTips": [
+        "Start Nationality certificate only after the identity document matches the spelling held by Ministry of Interior.",
+        "Keep the receipt for Police report; local counters in South Sudan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Nationality certificate",
+          "steps": [
+            {
+              "title": "Confirm Nationality certificate",
+              "body": "Check that Ministry of Interior is the body that accepts Nationality certificate for a resident of South Sudan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Nationality certificate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Nationality certificate and save the reference number. Use it if you later ask about Civil registration extract."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice and Constitutional Affairs",
+      "icon": "Scale",
+      "description": "Justice covers the courts, the public prosecution and publication of transitional laws.",
+      "services": [
+        {
+          "name": "Court filing",
+          "description": "Court filing is handled by Ministry of Justice and Constitutional Affairs for a resident of South Sudan."
+        },
+        {
+          "name": "Public prosecution enquiry",
+          "description": "Public prosecution enquiry is handled by Ministry of Justice and Constitutional Affairs for a resident of South Sudan."
+        },
+        {
+          "name": "Gazette notice",
+          "description": "Gazette notice is handled by Ministry of Justice and Constitutional Affairs for a resident of South Sudan."
+        }
+      ],
+      "commonIssues": [
+        "Court filing does not show the applicant in South Sudan",
+        "Public prosecution enquiry was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice and Constitutional Affairs record"
+      ],
+      "documentTips": [
+        "Start Court filing only after the identity document matches the spelling held by Ministry of Justice and Constitutional Affairs.",
+        "Keep the receipt for Public prosecution enquiry; local counters in South Sudan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Court filing",
+          "steps": [
+            {
+              "title": "Confirm Court filing",
+              "body": "Check that Ministry of Justice and Constitutional Affairs is the body that accepts Court filing for a resident of South Sudan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Court filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Court filing and save the reference number. Use it if you later ask about Gazette notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanitarian",
+      "name": "Ministry of Humanitarian Affairs and Disaster Management",
+      "icon": "HandHeart",
+      "description": "Humanitarian affairs registers displaced people and coordinates disaster response with state authorities.",
+      "services": [
+        {
+          "name": "Displaced registration",
+          "description": "Displaced registration is handled by Ministry of Humanitarian Affairs and Disaster Management for a resident of South Sudan."
+        },
+        {
+          "name": "Disaster assessment",
+          "description": "Disaster assessment is handled by Ministry of Humanitarian Affairs and Disaster Management for a resident of South Sudan."
+        },
+        {
+          "name": "Relief partner liaison",
+          "description": "Relief partner liaison is handled by Ministry of Humanitarian Affairs and Disaster Management for a resident of South Sudan."
+        }
+      ],
+      "commonIssues": [
+        "Displaced registration does not show the applicant in South Sudan",
+        "Disaster assessment was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Humanitarian Affairs and Disaster Management record"
+      ],
+      "documentTips": [
+        "Start Displaced registration only after the identity document matches the spelling held by Ministry of Humanitarian Affairs and Disaster Management.",
+        "Keep the receipt for Disaster assessment; local counters in South Sudan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Displaced registration",
+          "steps": [
+            {
+              "title": "Confirm Displaced registration",
+              "body": "Check that Ministry of Humanitarian Affairs and Disaster Management is the body that accepts Displaced registration for a resident of South Sudan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Displaced registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Displaced registration and save the reference number. Use it if you later ask about Relief partner liaison."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "petroleum",
+      "name": "Ministry of Petroleum",
+      "icon": "Factory",
+      "description": "Petroleum covers the oil sector that funds the state, including contracts and environmental questions around the fields.",
+      "services": [
+        {
+          "name": "Petroleum contract query",
+          "description": "Petroleum contract query is handled by Ministry of Petroleum for a resident of South Sudan."
+        },
+        {
+          "name": "Community development fund",
+          "description": "Community development fund is handled by Ministry of Petroleum for a resident of South Sudan."
+        },
+        {
+          "name": "Oil-spill report",
+          "description": "Oil-spill report is handled by Ministry of Petroleum for a resident of South Sudan."
+        }
+      ],
+      "commonIssues": [
+        "Petroleum contract query does not show the applicant in South Sudan",
+        "Community development fund was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Petroleum record"
+      ],
+      "documentTips": [
+        "Start Petroleum contract query only after the identity document matches the spelling held by Ministry of Petroleum.",
+        "Keep the receipt for Community development fund; local counters in South Sudan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Petroleum contract query",
+          "steps": [
+            {
+              "title": "Confirm Petroleum contract query",
+              "body": "Check that Ministry of Petroleum is the body that accepts Petroleum contract query for a resident of South Sudan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Petroleum contract query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Petroleum contract query and save the reference number. Use it if you later ask about Oil-spill report."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
